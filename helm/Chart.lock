@@ -7,12 +7,12 @@ dependencies:
   version: 0.0.0-rc.85
 - name: onecx-chat-bff
   repository: oci://ghcr.io/onecx/charts
-  version: 0.0.0-rc.75
+  version: 0.0.0-rc.76
 - name: onecx-chat-ui
   repository: oci://ghcr.io/onecx/charts
   version: 0.0.0-rc.111
 - name: onecx-pipecat
   repository: oci://ghcr.io/onecx/charts
   version: 0.0.0-rc.50
-digest: sha256:8671c07ce2534ba16eb2d6b470d0c0b74b1fadda527a3d2e9a5b81ee7974fff4
-generated: "2026-12-03T17:14:12.250257761Z"
+digest: sha256:8bd4cd4fab357385d3370c2a39e43e3e4895b0302409a92e9b4ff5cd527eab98
+generated: "2026-12-04T15:42:42.788737302Z"
